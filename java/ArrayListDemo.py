@@ -1,6 +1,6 @@
 import java.util.ArrayList;
 public class ArrayListDemo
-{y
+{
     public static void main(String[] args)
     {
         ArrayList<String> cities = new ArrayList<>();
