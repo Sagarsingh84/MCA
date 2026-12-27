@@ -1,5 +1,9 @@
-def even_numbers(limit):
-    for number in range(0, limit + 1, 2):
-        yield number
+def my_gen():
+    yield "A"
+    yield "B"
+    yield "C"
 
-print(list(even_numbers(10)))
+g = my_gen()
+print(next(g))  
+print(next(g))  
+print(next(g))  
