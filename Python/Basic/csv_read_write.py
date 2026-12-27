@@ -1,8 +1,8 @@
 import csv
 
 rows = [
-    {"name": "Asha", "marks": 88},
-    {"name": "Rahul", "marks": 76},
+    {"name": "Sagar", "marks": 76},
+    {"name": "Mohit", "marks": 88},
 ]
 with open("students.csv", "w", newline="", encoding="utf-8") as file:
     writer = csv.DictWriter(file, fieldnames=["name", "marks"])
