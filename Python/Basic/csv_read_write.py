@@ -12,3 +12,4 @@ with open("students.csv", "w", newline="", encoding="utf-8") as file:
 with open("students.csv", newline="", encoding="utf-8") as file:
     for row in csv.DictReader(file):
         print(row)
+
