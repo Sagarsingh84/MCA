@@ -3,6 +3,6 @@ try:
     b = float(input("Denominator: "))
     print("Result:", a / b)
 except ValueError:
-    print("Please enter valid numbers.")
+    print("Please enter valid number.")
 except ZeroDivisionError:
     print("Cannot divide by zero.")
